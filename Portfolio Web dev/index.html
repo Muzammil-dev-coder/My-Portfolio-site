@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+</head>
+<body class="dark-theme">
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#" class="logo">MC</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#book">Book a Call</a></li>
+            </ul>
+            <button class="mobile-menu-btn"><i data-lucide="menu"></i></button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- About Me Section -->
+        <section id="about" class="about reveal">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2 class="section-title">Hello, I'm <span class="accent-text">Muzammil</span></h2>
+                        <h1 class="hero-title">Crafting digital experiences that drive results.</h1>
+                        <p class="about-desc">
+                            I am a professional Web Developer passionate about building fast, responsive, and reliable web applications. With a focus on clean design and robust architecture, I transform complex problems into elegant, user-friendly solutions. Let's build something extraordinary together.
+                        </p>
+                        <div class="about-actions">
+                            <a href="#projects" class="btn btn-primary">View My Work</a>
+                            <a href="#contact" class="btn btn-secondary">Let's Talk <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="about-image-wrapper">
+                        <img src="https://i.ibb.co/rPQJYBq/WEb-photo.jpg" alt="Muzammil" class="about-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills reveal">
+            <div class="container">
+                <h2 class="section-title text-center">My <span class="accent-text">Expertise</span></h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i data-lucide="layout" class="skill-icon"></i>
+                        <h3>Frontend</h3>
+                        <p>HTML5, CSS3, JavaScript, React.js</p>
+                    </div>
+                    <div class="skill-card">
+                        <i data-lucide="server" class="skill-icon"></i>
+                        <h3>Backend</h3>
+                        <p>Node.js, Express, REST APIs</p>
+                    </div>
+                    <div class="skill-card">
+                        <i data-lucide="app-window" class="skill-icon"></i>
+                        <h3>GUI Development</h3>
+                        <p>Tkinter, CustomTkinter, Desktop Apps</p>
+                    </div>
+                    <div class="skill-card">
+                        <i data-lucide="palette" class="skill-icon"></i>
+                        <h3>Design</h3>
+                        <p>Figma, UI / UX, Prototyping</p>
+                    </div>
+                </div>
+                
+                <!-- Infinite Marquee Animation -->
+                <div class="skills-marquee">
+                    <div class="marquee-content">
+                        <span><i class="devicon-css3-plain colored"></i> CSS</span><span class="dot">•</span>
+                        <span><i class="devicon-html5-plain colored"></i> HTML</span><span class="dot">•</span>
+                        <span><i class="devicon-python-plain colored"></i> Python</span><span class="dot">•</span>
+                        <span><i class="devicon-cplusplus-plain colored"></i> C++</span><span class="dot">•</span>
+                        <span><i class="devicon-figma-plain colored"></i> UI/UX</span><span class="dot">•</span>
+                        <span><i class="devicon-javascript-plain colored"></i> JavaScript</span><span class="dot">•</span>
+                        <!-- Duplicate for infinite scroll -->
+                        <span><i class="devicon-css3-plain colored"></i> CSS</span><span class="dot">•</span>
+                        <span><i class="devicon-html5-plain colored"></i> HTML</span><span class="dot">•</span>
+                        <span><i class="devicon-python-plain colored"></i> Python</span><span class="dot">•</span>
+                        <span><i class="devicon-cplusplus-plain colored"></i> C++</span><span class="dot">•</span>
+                        <span><i class="devicon-figma-plain colored"></i> UI/UX</span><span class="dot">•</span>
+                        <span><i class="devicon-javascript-plain colored"></i> JavaScript</span><span class="dot">•</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects reveal">
+            <div class="container">
+                <h2 class="section-title text-center">Featured <span class="accent-text">Projects</span></h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <div class="project-img-container">
+                            <img src="https://files.manuscdn.com/webdev_screenshots/2025/12/21/hFojwfzTqrDr5yoJfEZbjK.png" alt="Weapon & Ammunition GUI Dashboard" class="project-img" style="object-fit: cover;">
+                        </div>
+                        <div class="project-info">
+                            <h3>Weapon Inventory GUI</h3>
+                            <p style="font-size: 0.85rem; color: var(--accent-primary); margin-top: -0.2rem; margin-bottom: 0.8rem; font-style: italic;">Created in free time</p>
+                            <p>A modern web-based graphical user interface for a C++ inventory management system featuring interactive dashboards.</p>
+                            <div class="tech-stack">
+                                <span>GUI Design</span>
+                                <span>C++</span>
+                                <span>Dashboard</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://weapongui-6exoky9d.manus.space/" target="_blank" class="btn btn-outline full-width">View Live Project</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials reveal">
+            <div class="container">
+                <h2 class="section-title text-center">Client <span class="accent-text">Testimonials</span></h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card testimonial-empty">
+                        <p class="empty-placeholder-text">Testimonial coming soon...</p>
+                    </div>
+                    <div class="testimonial-card testimonial-empty">
+                        <p class="empty-placeholder-text">Testimonial coming soon...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact reveal">
+            <div class="container">
+                <h2 class="section-title text-center">Get in <span class="accent-text">Touch</span></h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <p>Have a project in mind or just want to say hi? Feel free to reach out directly or send a message through the form.</p>
+                        <ul class="contact-details">
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#EA4335"/></svg>
+                                mfmuzammil123987@gmail.com
+                            </li>
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#34A853"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                                03706065985
+                            </li>
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#EA4335"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+                                Remote / Worldwide
+                            </li>
+                        </ul>
+                        <div class="social-links">
+                            <!-- WhatsApp Link - opens direct chat, no call -->
+                            <a href="https://wa.me/923706065985?text=Hi%20Muzammil%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20connect!" target="_blank" title="WhatsApp Me">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                  <path fill="#25D366" d="M12.031 0C5.385 0 0 5.386 0 12.034c0 2.126.554 4.2 1.606 6.027L.055 23.957l6.046-1.585a11.97 11.97 0 0 0 5.93 1.582h.005c6.645 0 12.036-5.385 12.036-12.033 0-3.22-1.254-6.248-3.53-8.528A11.968 11.968 0 0 0 12.031 0z"/>
+                                  <path fill="#FFFFFF" d="M19.102 4.887A10.015 10.015 0 0 0 12.023 1.95C6.488 1.95 1.983 6.455 1.983 11.99a9.98 9.98 0 0 0 1.517 5.34l-1.026 3.748 3.834-1.006a10.02 10.02 0 0 0 5.71 1.761h.004c5.534 0 10.04-4.505 10.04-10.04 0-2.682-1.043-5.204-2.94-7.106h-.02zM12.023 19.962a8.038 8.038 0 0 1-4.103-1.127l-.294-.174-3.05.8.815-2.973-.191-.304A8.026 8.026 0 0 1 3.935 11.99c0-4.462 3.63-8.09 8.092-8.09 2.162 0 4.195.843 5.725 2.373a8.064 8.064 0 0 1 2.366 5.725c-.004 4.462-3.634 8.09-8.095 8.09v-.026zm4.442-6.07c-.244-.122-1.442-.713-1.666-.795-.224-.082-.387-.122-.55.122-.163.245-.632.795-.775.958-.143.163-.286.183-.53.061-.244-.122-1.028-.378-1.958-1.206-.723-.645-1.21-1.44-1.353-1.684-.143-.245-.015-.378.107-.5.11-.11.244-.286.366-.428.122-.143.163-.245.244-.408.082-.163.041-.306-.02-.428-.061-.122-.55-1.326-.754-1.816-.198-.476-.4-.413-.55-.42-.143-.008-.306-.008-.469-.008s-.428.061-.652.306c-.224.245-.856.836-.856 2.039s.877 2.365 1 2.528c.122.163 1.722 2.628 4.17 3.684.583.251 1.039.401 1.395.513.585.186 1.118.16 1.54.097.472-.07 1.442-.59 1.646-1.161.204-.57.204-1.06.143-1.161-.06-.102-.224-.163-.468-.285z"/>
+                                </svg>
+                            </a>
+                            <!-- Gmail Link - opens Gmail compose window -->
+                            <a href="https://mail.google.com/mail/?view=cm&to=mfmuzammil123987@gmail.com&su=Hello%20from%20your%20Portfolio" target="_blank" title="Email Me on Gmail">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#EA4335"/></svg>
+                            </a>
+                            <!-- LinkedIn Link -->
+                            <a href="https://www.linkedin.com/in/Muzammil-dev-coder" target="_blank" title="LinkedIn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="#0A66C2"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                            </a>
+                            <!-- GitHub Link -->
+                            <a href="https://github.com/Muzammil-dev-coder" target="_blank" title="GitHub">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="#ffffff"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <form id="contact-form" class="contact-form panel">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <!-- Hidden field to identify form type -->
+                        <input type="hidden" name="form_type" value="Contact Form">
+                        <button type="submit" class="btn btn-primary" id="contact-submit">Send Message</button>
+                        <p id="contact-status" style="display: none; margin-top: 1rem; font-size: 0.9rem; color: #25D366;">Message sent successfully!</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Book a Call Section (Moved to Last) -->
+        <section id="book" class="book-call reveal">
+            <div class="container">
+                <div class="book-wrapper panel">
+                    <div class="book-text">
+                        <h2>Ready to scale your business?</h2>
+                        <p>Schedule a discovery call to discuss your project needs, goals, and how we can achieve them together.</p>
+                        <div class="time-card">
+                            <div class="time-card-title">My Local Time</div>
+                            <div class="time-badge" style="margin-bottom: 0;">
+                                <span class="live-dot"></span>
+                                <span id="real-time-clock">Loading local time...</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="book-calendar">
+                        <!-- Dynamic Calendar UI -->
+                        <div class="calendar-ui">
+                            <div class="cal-header">
+                                <i data-lucide="chevron-left" id="cal-prev" style="cursor: pointer;"></i>
+                                <span id="cal-month-year">October 2026</span>
+                                <i data-lucide="chevron-right" id="cal-next" style="cursor: pointer;"></i>
+                            </div>
+                            <div class="cal-days">
+                                <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+                            </div>
+                            <div class="cal-dates" id="calendar-dates">
+                                <!-- JS will inject dates here -->
+                            </div>
+                            <!-- Time Slot Picker -->
+                            <div id="time-slot-section" style="margin-top: 1.2rem; display: none;">
+                                <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.7rem; letter-spacing: 0.5px; text-transform: uppercase;">Select a Time Slot</p>
+                                <div id="time-slots" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem;">
+                                    <span class="time-slot">9:00 AM</span>
+                                    <span class="time-slot">10:00 AM</span>
+                                    <span class="time-slot">11:00 AM</span>
+                                    <span class="time-slot">1:00 PM</span>
+                                    <span class="time-slot">2:00 PM</span>
+                                    <span class="time-slot">3:00 PM</span>
+                                    <span class="time-slot">4:00 PM</span>
+                                    <span class="time-slot">5:00 PM</span>
+                                    <span class="time-slot">6:00 PM</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Booking Form -->
+                            <form id="book-form" style="margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.8rem;">
+                                <input type="text" name="name" placeholder="Your Name" required style="padding: 0.8rem; background: var(--bg-main); border: 1px solid var(--border-color); color: var(--text-main); border-radius: 4px; font-family: var(--font-main);">
+                                <input type="email" name="email" placeholder="Your Email" required style="padding: 0.8rem; background: var(--bg-main); border: 1px solid var(--border-color); color: var(--text-main); border-radius: 4px; font-family: var(--font-main);">
+                                <input type="hidden" name="date" id="selected-date" value="">
+                                <input type="hidden" name="time" id="selected-time" value="">
+                                <input type="hidden" name="form_type" value="Book a Call">
+                                <button type="submit" class="btn btn-primary full-width" id="book-submit">Confirm Booking</button>
+                                <p id="book-status" style="display: none; text-align: center; font-size: 0.9rem; color: #00c853; margin-top: 0.5rem;">Booking confirmed!</p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 Muzammil. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
